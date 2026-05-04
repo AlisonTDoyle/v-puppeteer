@@ -1,7 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { SideMenu } from '../side-menu/side-menu';
 import { EmotionPreview } from '../emotion-preview/emotion-preview';
 import { LivePreview } from "../live-preview/live-preview";
+import { WebcamService } from '../../services/webcam-service';
 
 @Component({
   selector: 'app-main-page',
@@ -13,4 +14,5 @@ import { LivePreview } from "../live-preview/live-preview";
   templateUrl: './main-page.html',
   styleUrl: './main-page.css',
 })
-export class MainPage {}
+export class MainPage {
+}

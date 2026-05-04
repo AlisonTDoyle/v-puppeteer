@@ -3,7 +3,10 @@
 
     <h3 class="mt-8 mb-2">Webcam</h3>
     <select class="select w-full ">
-        <option disabled>Select Webcam</option>
+        <option [defaultSelected]="true" disabled>Select Webcam</option>
+        <option *ngFor="let input of videoInputs">
+            {{input.label}}
+        </option>
     </select>
 
     <h3 class="mt-8 mb-2">Emotions</h3>
