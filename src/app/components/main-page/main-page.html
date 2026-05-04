@@ -1,0 +1,81 @@
+<div class="h-screen">
+    <div class="grid grid-cols-[20%_40%_40%] h-full">
+        <div class="bg-base-200 p-8 shadow-sm">
+            <h2>V-Puppeteer</h2>
+
+            <h3 class="mt-8 mb-2">Webcam</h3>
+            <select class="select w-full ">
+                <option disabled>Select Webcam</option>
+            </select>
+
+            <h3 class="mt-8 mb-2">Emotions</h3>
+            <ul class="menu bg-base-300 rounded-box w-full">
+                <li><a>Neutral</a></li>
+                <li><a>Happy</a></li>
+                <li><a>Sad</a></li>
+                <li><a>Angry</a></li>
+                <li><a>Excited</a></li>
+                <li><a>Embarrassed</a></li>
+            </ul>
+
+            <h3 class="mt-8 mb-2">Settings</h3>
+            <label class="label">
+                <input type="checkbox" class="checkbox" />
+                Enable Boil
+            </label>
+        </div>
+
+        <div class="py-8 pl-8 pr-4">
+            <div class="card bg-base-200 w-full shadow-sm h-full">
+                <div class="card-body">
+                    <h2 class="card-title">Happy - Preview</h2>
+                    <div class="flex justify-center">
+                        <!-- <div class="skeleton w-120 h-120 my-8"></div> -->
+                        <div class="bg-neutral-900 w-120 h-120 my-8"></div>
+                    </div>
+                    <div class="grid grid-cols-[50%_25%_25%] items-center">
+                        <p>Open Mouth</p>
+                        <div class="p-2">
+                            <button class="btn btn-primary w-full">Upload</button>
+                        </div>
+                        <div class="p-2">
+                            <button class="btn btn-primary w-full">Preview</button>
+                        </div>
+
+                        <p>Closed Mouth</p>
+                        <div class="p-2">
+                            <button class="btn btn-primary w-full">Upload</button>
+                        </div>
+                        <div class="p-2">
+                            <button class="btn btn-primary w-full">Preview</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="py-8 pr-8 pl-4">
+            <div class="card bg-base-200 w-full shadow-sm h-full">
+                <div class="card-body">
+                    <h2 class="card-title">Live Preview</h2>
+                    <div class="flex justify-center">
+                        <!-- <div class="skeleton w-120 h-120 my-8"></div> -->
+                        <div class="bg-neutral-900 w-120 h-120 my-8"></div>
+                    </div>
+
+                    <div class="">
+                        <p><b>Current Emotion:</b> Happy</p>
+                        <div class="grid grid-cols-[50%_50%] items-center">
+                            <div class="p-2">
+                                <button class="btn btn-primary w-full">Start/Stop Preview</button>
+                            </div>
+                            <div class="p-2">
+                                <button class="btn btn-primary w-full">Pop Out Avatar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
