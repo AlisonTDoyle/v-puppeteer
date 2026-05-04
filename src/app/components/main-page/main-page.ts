@@ -1,8 +1,15 @@
 import { Component } from '@angular/core';
+import { SideMenu } from '../side-menu/side-menu';
+import { EmotionPreview } from '../emotion-preview/emotion-preview';
+import { LivePreview } from "../live-preview/live-preview";
 
 @Component({
   selector: 'app-main-page',
-  imports: [],
+  imports: [
+    SideMenu,
+    EmotionPreview,
+    LivePreview
+],
   templateUrl: './main-page.html',
   styleUrl: './main-page.css',
 })
