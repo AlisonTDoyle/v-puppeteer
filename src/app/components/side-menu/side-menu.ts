@@ -1,5 +1,5 @@
 import { ChangeDetectorRef, Component, OnInit, output } from '@angular/core';
-import { WebcamService } from '../../services/webcam-service';
+import { WebcamService } from '../../services/webcam-service/webcam-service';
 import { CommonModule } from '@angular/common';
 
 @Component({
