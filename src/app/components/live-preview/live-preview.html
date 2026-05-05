@@ -4,11 +4,11 @@
             <h2 class="card-title">Live Preview</h2>
             <div class="flex justify-center">
                 <!-- <div class="skeleton w-120 h-120 my-8"></div> -->
-                <div class="bg-neutral-900 w-120 h-120 my-8"></div>
+                <face-tracker [selectedVideoInput]="selectedVideoInput" (detectedEmotion)="UpdateCurrentEmotion($event)"></face-tracker>
             </div>
 
             <div class="">
-                <p><b>Current Emotion:</b> Happy</p>
+                <p><b>Current Emotion:</b> {{currentEmotion}}</p>
                 <div class="grid grid-cols-[50%_50%] items-center">
                     <div class="p-2">
                         <button class="btn btn-primary w-full">Start/Stop Preview</button>
