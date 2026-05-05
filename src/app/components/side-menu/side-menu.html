@@ -4,19 +4,16 @@
     <h3 class="mt-8 mb-2">Webcam</h3>
     <select class="select w-full ">
         <option [defaultSelected]="true" disabled>Select Webcam</option>
-        <option *ngFor="let input of videoInputs">
+        <option *ngFor="let input of videoInputs" (click)="WebcamSelectionChanged($event)">
             {{input.label}}
         </option>
     </select>
 
     <h3 class="mt-8 mb-2">Emotions</h3>
     <ul class="menu bg-base-300 rounded-box w-full">
-        <li><a>Neutral</a></li>
-        <li><a>Happy</a></li>
-        <li><a>Sad</a></li>
-        <li><a>Angry</a></li>
-        <li><a>Excited</a></li>
-        <li><a>Embarrassed</a></li>
+        <li *ngFor="let emotion of emotions" (click)="EmotionSelectionChanged($event)">
+            <a>{{emotion}}</a>
+        </li>
     </ul>
 
     <h3 class="mt-8 mb-2">Settings</h3>
