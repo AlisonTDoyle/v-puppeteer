@@ -1,6 +1,6 @@
 <div class="h-screen">
     <div class="grid grid-cols-[20%_40%_40%] h-full">
-        <side-menu (selectedVideoInput)="selectedVideoInput" (selectedEmotion)="selectedEmotion"></side-menu>
+        <side-menu (selectedVideoInput)="UpdateCurrentVideoInput($event)" (selectedEmotion)="selectedEmotion"></side-menu>
 
         <emotion-preview></emotion-preview>
 

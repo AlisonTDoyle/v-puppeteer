@@ -1,6 +1,4 @@
 import { ChangeDetectorRef, Component, input } from '@angular/core';
-import * as canvas from 'canvas';
-import * as faceapi from 'face-api.js';
 import { FaceTracker } from "../face-tracker/face-tracker";
 
 @Component({
